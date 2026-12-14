@@ -1,0 +1,20 @@
+---
+title: Vaste links voor de QR-codes in het boek
+---
+
+# Vaste links voor de QR-codes in het boek
+
+De QR-codes in het *Belgisch Brouwerijhandboek* verwijzen naar de korte links hieronder, niet rechtstreeks naar een notebook.
+Verhuist of hernoemt een notebook, pas dan enkel het doel aan in `docs/q/<code>/index.html` (en in `links.csv`):
+de gedrukte QR-codes blijven werken. **Verwijder of hernoem nooit een map onder `docs/q/`.**
+
+| Code | Oefening | Vaste link |
+|---|---|---|
+| h1-1 | Hoofdstuk 1, Oefening 1 — Schematisch model van het brouwproces | [/q/h1-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h1-1/) |
+| h1-2 | Hoofdstuk 1, Oefening 2 — Sectordata analyseren (nieuwe Colab-notebook) | [/q/h1-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h1-2/) |
+| h2-1 | Hoofdstuk 2, Oefening 1 — Mash-pH-model (Henderson–Hasselbalch) | [/q/h2-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h2-1/) |
+| h2-2 | Hoofdstuk 2, Oefening 2 — Waterprofiel en restalkaliniteit | [/q/h2-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h2-2/) |
+| h2-3 | Hoofdstuk 2, Oefening 3 — Waterblending | [/q/h2-3/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h2-3/) |
+| h2-4 | Hoofdstuk 2, Oefening 4 — Zouttoevoegingen en waterdesign | [/q/h2-4/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h2-4/) |
+| h2-5 | Hoofdstuk 2, Oefening 5 — Zout + zuur naar mash-pH | [/q/h2-5/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h2-5/) |
+| h2-6 | Hoofdstuk 2, Oefening 6 — Capstone: automatisch waterdesign | [/q/h2-6/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h2-6/) |

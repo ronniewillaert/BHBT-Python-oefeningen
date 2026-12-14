@@ -1,0 +1,9 @@
+code,titel,doel
+h1-1,"Hoofdstuk 1, Oefening 1 — Schematisch model van het brouwproces",https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/01_Deel_I_Context/H1_Belgische_brouwerijsector/BHBT_H1_Oefening1_Schematisch_IPO_model.ipynb
+h1-2,"Hoofdstuk 1, Oefening 2 — Sectordata analyseren (nieuwe Colab-notebook)",https://colab.research.google.com/
+h2-1,"Hoofdstuk 2, Oefening 1 — Mash-pH-model (Henderson–Hasselbalch)",https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H2_Water/01_Mash_pH_model_HH.ipynb
+h2-2,"Hoofdstuk 2, Oefening 2 — Waterprofiel en restalkaliniteit",https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H2_Water/02_Waterprofiel_RA.ipynb
+h2-3,"Hoofdstuk 2, Oefening 3 — Waterblending",https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H2_Water/03_Water_blending_optimizer.ipynb
+h2-4,"Hoofdstuk 2, Oefening 4 — Zouttoevoegingen en waterdesign",https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H2_Water/04_Zouttoevoegingen_stijl_waterdesign.ipynb
+h2-5,"Hoofdstuk 2, Oefening 5 — Zout + zuur naar mash-pH",https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H2_Water/05_Zout_zuur_naar_mash_pH_doel.ipynb
+h2-6,"Hoofdstuk 2, Oefening 6 — Capstone: automatisch waterdesign",https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H2_Water/06_Capstone_AutoWaterDesign_Tripel_IPA_Stout.ipynb
