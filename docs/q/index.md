@@ -18,3 +18,8 @@ de gedrukte QR-codes blijven werken. **Verwijder of hernoem nooit een map onder 
 | h2-4 | Hoofdstuk 2, Oefening 4 — Zouttoevoegingen en waterdesign | [/q/h2-4/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h2-4/) |
 | h2-5 | Hoofdstuk 2, Oefening 5 — Zout + zuur naar mash-pH | [/q/h2-5/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h2-5/) |
 | h2-6 | Hoofdstuk 2, Oefening 6 — Capstone: automatisch waterdesign | [/q/h2-6/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h2-6/) |
+| h3-1 | Hoofdstuk 3, Oefening 1 — Veilige bewaartijd van gerst | [/q/h3-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h3-1/) |
+| h3-2 | Hoofdstuk 3, Oefening 2 — Afbraak van β-glucaan tijdens het kiemen | [/q/h3-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h3-2/) |
+| h3-3 | Hoofdstuk 3, Oefening 3 — Afeesten: enzymen, DMS-voorloper en kleur | [/q/h3-3/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h3-3/) |
+| h3-4 | Hoofdstuk 3, Oefening 4 — Moutanalyse en modificatie | [/q/h3-4/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h3-4/) |
+| h3-5 | Hoofdstuk 3, Oefening 5 — Van moutkwaliteit naar filtratiesnelheid | [/q/h3-5/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h3-5/) |
