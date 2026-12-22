@@ -53,7 +53,14 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 > **Kernidee:** waterdesign is geen losse berekening, maar een gekoppeld chemisch systeem waarin ionensamenstelling, alkaliniteit en pH elkaar beïnvloeden.
 
 #### Hoofdstuk 3 — Mout
-> *Notebooks in voorbereiding*
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Veilige bewaartijd van gerst](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H3_Mout/01_Veilige_bewaartijd_gerst.ipynb) | Een lineair model op logaritmische schaal voor de bewaartijd in functie van vocht en temperatuur. |
+| 2 | [Afbraak van β-glucaan tijdens het kiemen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H3_Mout/02_Cytolyse_beta_glucaan_kiemen.ipynb) | Twee kinetische modellen voor de cytolyse, met het stoptijdstip en het ademhalingsverlies. |
+| 3 | [Afeesten: enzymen, DMS-voorloper en kleur](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H3_Mout/03_Eesten_enzymen_DMS_kleur.ipynb) | Arrheniuskinetiek langs een eestprogramma, met de afweging tussen enzymen, SMM en kleur. |
+| 4 | [Moutanalyse en modificatie](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H3_Mout/04_Moutanalyse_en_modificatie.ipynb) | Moutcertificaten verwerken met pandas en toetsen aan de streefwaarden. |
+| 5 | [Van moutkwaliteit naar filtratiesnelheid](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H3_Mout/05_Filtratie_moutkwaliteit.ipynb) | De wet van Darcy met een gevoeligheidsanalyse van viscositeit, fijne deeltjes en drukverschil. |
 
 #### Hoofdstuk 4 — Hop
 > *Notebooks in voorbereiding*
