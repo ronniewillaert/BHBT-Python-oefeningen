@@ -166,7 +166,7 @@ De wet van Darcy met een gevoeligheidsanalyse van viscositeit, fijne deeltjes en
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
 </a>
 
-Zeven rekenbladen met invulvelden: weken, drogen, kostprijs, stort, kleur, enzymen en alcohol.
+Zeven rekenbladen met invulvelden: weken, drogen, kostprijs, storting, kleur, enzymen en alcohol.
 
 ---
 
