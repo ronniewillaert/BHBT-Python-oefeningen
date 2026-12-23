@@ -216,6 +216,58 @@ Vijf rekenbladen met invulvelden: bitterheid, hoeveelheid hop, vervanging, dry h
 
 ---
 
+### Hoofdstuk 5 — Gist
+
+Twee notebooks volgen de gist: eerst in de tank, dan in een alcoholvrij bier.
+
+---
+
+### 1. Groei en suikeropname
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/01_Groei_en_suikeropname.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Celgroei, sterolen en de volgorde van de suikers: te weinig gist, te weinig zuurstof of te koud?
+
+---
+
+### 2. Alcoholvrij bier ontwerpen
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/02_Alcoholvrij_bier.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Van suikerprofiel en gistsoort naar alcoholgehalte, met een Monte Carlo-simulatie van de veiligheidsmarge.
+
+---
+
+### Rekenhulp gist voor de hobbybrouwer
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/H_Rekenhulp_gist.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Zes rekenbladen met invulvelden: pakjes, starter, gist uit de pot, vergistingsgraad, een andere gist en CO₂ in de kelder.
+
+---
+
+### Hoofdstuk 9 — Gisting en maturatie
+
+De eerste notebook hoort bij 9.2 Gistbeheer.
+
+---
+
+### 1. Propagatie en hergebruik plannen
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/05_Deel_V_Gisting/H9_Gisting/01_Propagatie_en_hergebruik.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Stappen en duur van een propagatie, een planning per generatie en het goedkoopste aantal generaties.
+
+---
+
 ## Didactische positionering
 
 Deze repository bevat geen losse berekeningen.  

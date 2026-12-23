@@ -73,7 +73,12 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | Hobby | [Rekenhulp voor hop](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H4_Hop/H_Rekenhulp_hop.ipynb) | Vijf rekenbladen met invulvelden: bitterheid, hoeveelheid hop, vervanging, dry hop en veilig bottelen. |
 
 #### Hoofdstuk 5 — Gist
-> *Notebooks in voorbereiding*
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Groei en suikeropname](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/01_Groei_en_suikeropname.ipynb) | Celgroei, sterolen en de volgorde van de suikers: te weinig gist, te weinig zuurstof of te koud? |
+| 2 | [Alcoholvrij bier ontwerpen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/02_Alcoholvrij_bier.ipynb) | Van suikerprofiel en gistsoort naar alcoholgehalte, met een Monte Carlo-simulatie van de veiligheidsmarge. |
+| Hobby | [Rekenhulp voor gist](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/H_Rekenhulp_gist.ipynb) | Zes rekenbladen met invulvelden: pakjes, starter, gist uit de pot, vergistingsgraad, een andere gist en CO₂ in de kelder. |
 
 ---
 
@@ -91,6 +96,16 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 
 #### Hoofdstuk 8 — Procescontrole & schaal
 > *Notebooks in voorbereiding*
+
+---
+
+### Deel V — Gisting en maturatie
+
+#### Hoofdstuk 9 — Gisting en maturatie
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Propagatie en hergebruik plannen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/05_Deel_V_Gisting/H9_Gisting/01_Propagatie_en_hergebruik.ipynb) | Stappen en duur van een propagatie, een planning per generatie en het goedkoopste aantal generaties. |
 
 ---
 
@@ -122,8 +137,10 @@ BHBT-Python-oefeningen/
 │   ├── 03_Deel_III_Wortproductie/
 │   │   ├── H6_Maischen_Filtratie/
 │   │   └── H7_Koken_Koelen/
-│   └── 04_Deel_IV_Procescontrole/
-│       └── H8_Procescontrole_Schaal/
+│   ├── 04_Deel_IV_Procescontrole/
+│   │   └── H8_Procescontrole_Schaal/
+│   └── 05_Deel_V_Gisting/
+│       └── H9_Gisting/
 ├── data/
 ├── docs/
 ├── LICENSE
