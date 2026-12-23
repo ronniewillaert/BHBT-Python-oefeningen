@@ -24,3 +24,7 @@ de gedrukte QR-codes blijven werken. **Verwijder of hernoem nooit een map onder 
 | h3-4 | Hoofdstuk 3, Oefening 4 — Moutanalyse en modificatie | [/q/h3-4/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h3-4/) |
 | h3-5 | Hoofdstuk 3, Oefening 5 — Van moutkwaliteit naar filtratiesnelheid | [/q/h3-5/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h3-5/) |
 | h3-hobby | Hoofdstuk 3, hobbyeditie — Rekenhulp voor mout en bier | [/q/h3-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h3-hobby/) |
+| h4-1 | Hoofdstuk 4, Oefening 1 — Isomerisatiekinetiek in ketel en whirlpool | [/q/h4-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h4-1/) |
+| h4-2 | Hoofdstuk 4, Oefening 2 — IBU-modellen vergelijken en afstellen | [/q/h4-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h4-2/) |
+| h4-3 | Hoofdstuk 4, Oefening 3 — Dry hopping: extractie tegen de tijd | [/q/h4-3/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h4-3/) |
+| h4-hobby | Hoofdstuk 4, hobbyeditie — Rekenhulp voor hop | [/q/h4-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h4-hobby/) |
