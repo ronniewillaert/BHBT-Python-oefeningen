@@ -61,6 +61,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 3 | [Afeesten: enzymen, DMS-voorloper en kleur](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H3_Mout/03_Eesten_enzymen_DMS_kleur.ipynb) | Arrheniuskinetiek langs een eestprogramma, met de afweging tussen enzymen, SMM en kleur. |
 | 4 | [Moutanalyse en modificatie](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H3_Mout/04_Moutanalyse_en_modificatie.ipynb) | Moutcertificaten verwerken met pandas en toetsen aan de streefwaarden. |
 | 5 | [Van moutkwaliteit naar filtratiesnelheid](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H3_Mout/05_Filtratie_moutkwaliteit.ipynb) | De wet van Darcy met een gevoeligheidsanalyse van viscositeit, fijne deeltjes en drukverschil. |
+| Hobby | [Rekenhulp voor mout en bier](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H3_Mout/H_Rekenhulp_mout_en_bier.ipynb) | Zeven rekenbladen met invulvelden voor de hobbybrouwer, zonder code te lezen. |
 
 #### Hoofdstuk 4 — Hop
 > *Notebooks in voorbereiding*

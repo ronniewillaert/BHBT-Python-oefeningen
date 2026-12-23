@@ -160,6 +160,16 @@ De wet van Darcy met een gevoeligheidsanalyse van viscositeit, fijne deeltjes en
 
 ---
 
+### Rekenhulp voor de hobbybrouwer
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H3_Mout/H_Rekenhulp_mout_en_bier.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Zeven rekenbladen met invulvelden: weken, drogen, kostprijs, stort, kleur, enzymen en alcohol.
+
+---
+
 ## Didactische positionering
 
 Deze repository bevat geen losse berekeningen.  
