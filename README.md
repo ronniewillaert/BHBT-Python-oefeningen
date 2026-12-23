@@ -64,7 +64,13 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | Hobby | [Rekenhulp voor mout en bier](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H3_Mout/H_Rekenhulp_mout_en_bier.ipynb) | Zeven rekenbladen met invulvelden voor de hobbybrouwer, zonder code te lezen. |
 
 #### Hoofdstuk 4 — Hop
-> *Notebooks in voorbereiding*
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Isomerisatiekinetiek in ketel en whirlpool](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H4_Hop/01_Isomerisatiekinetiek.ipynb) | Vorming en afbraak van iso-α-zuren met Arrheniuskinetiek, bij een vaste of wisselende temperatuur. |
+| 2 | [IBU-modellen vergelijken en afstellen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H4_Hop/02_IBU_modellen.ipynb) | Tinseth, Rager en Garetz naast elkaar, met een correctiefactor uit eigen metingen. |
+| 3 | [Dry hopping: extractie tegen de tijd](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H4_Hop/03_Dry_hopping_extractie.ipynb) | Een eerste-orde-model aanpassen aan meetpunten, en contacttijd, dosis en bierverlies afwegen. |
+| Hobby | [Rekenhulp voor hop](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H4_Hop/H_Rekenhulp_hop.ipynb) | Vijf rekenbladen met invulvelden: bitterheid, hoeveelheid hop, vervanging, dry hop en veilig bottelen. |
 
 #### Hoofdstuk 5 — Gist
 > *Notebooks in voorbereiding*

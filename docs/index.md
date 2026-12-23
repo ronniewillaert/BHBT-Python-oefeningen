@@ -170,6 +170,52 @@ Zeven rekenbladen met invulvelden: weken, drogen, kostprijs, storting, kleur, en
 
 ---
 
+### Hoofdstuk 4 — Hop
+
+Drie notebooks volgen de hop van de ketel tot de koude tank.
+
+---
+
+### 1. Isomerisatiekinetiek in ketel en whirlpool
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H4_Hop/01_Isomerisatiekinetiek.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vorming en afbraak van iso-α-zuren met Arrheniuskinetiek, bij een vaste of wisselende temperatuur.
+
+---
+
+### 2. IBU-modellen vergelijken en afstellen
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H4_Hop/02_IBU_modellen.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Tinseth, Rager en Garetz naast elkaar, met een correctiefactor uit eigen metingen.
+
+---
+
+### 3. Dry hopping: extractie tegen de tijd
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H4_Hop/03_Dry_hopping_extractie.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een eerste-orde-model aanpassen aan meetpunten, en contacttijd, dosis en bierverlies afwegen.
+
+---
+
+### Rekenhulp hop voor de hobbybrouwer
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H4_Hop/H_Rekenhulp_hop.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vijf rekenbladen met invulvelden: bitterheid, hoeveelheid hop, vervanging, dry hop en veilig bottelen.
+
+---
+
 ## Didactische positionering
 
 Deze repository bevat geen losse berekeningen.  
