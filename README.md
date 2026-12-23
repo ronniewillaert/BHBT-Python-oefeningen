@@ -106,6 +106,9 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | # | Notebook | Beschrijving |
 |---|----------|--------------|
 | 1 | [Propagatie en hergebruik plannen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/05_Deel_V_Gisting/H9_Gisting/01_Propagatie_en_hergebruik.ipynb) | Stappen en duur van een propagatie, een planning per generatie en het goedkoopste aantal generaties. |
+| 2 | [Vergistingscurve en diacetylrust](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/05_Deel_V_Gisting/H9_Gisting/02_Vergistingscurve_en_diacetyl.ipynb) | Een curve aanpassen op metingen, en met een temperatuurprofiel het diacetyl en de tanktijd volgen. |
+| 3 | [Warmte, koeling en CO₂-druk in een tank](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/05_Deel_V_Gisting/H9_Gisting/03_Warmte_koeling_en_druk.ipynb) | De warmte van de gist, de maat van de koelmantel en de druk na het sluiten van het ventiel. |
+| Hobby | [Rekenhulp voor gisting en bottelen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/05_Deel_V_Gisting/H9_Gisting/H_Rekenhulp_gisting_en_bottelen.ipynb) | Vijf rekenbladen met invulvelden: vergistingsgraad, warmte van het gistvat, bottelsuiker, verborgen suiker en druk in fles of fust. |
 
 ---
 

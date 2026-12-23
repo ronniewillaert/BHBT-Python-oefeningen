@@ -254,7 +254,7 @@ Zes rekenbladen met invulvelden: pakjes, starter, gist uit de pot, vergistingsgr
 
 ### Hoofdstuk 9 — Gisting en maturatie
 
-De eerste notebook hoort bij 9.2 Gistbeheer.
+De eerste notebook plant de gist zelf, de twee andere volgen het bier in de tank.
 
 ---
 
@@ -265,6 +265,36 @@ De eerste notebook hoort bij 9.2 Gistbeheer.
 </a>
 
 Stappen en duur van een propagatie, een planning per generatie en het goedkoopste aantal generaties.
+
+---
+
+### 2. Vergistingscurve en diacetylrust
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/05_Deel_V_Gisting/H9_Gisting/02_Vergistingscurve_en_diacetyl.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een curve aanpassen op metingen, en met een temperatuurprofiel het diacetyl en de tanktijd volgen.
+
+---
+
+### 3. Warmte, koeling en CO₂-druk in een tank
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/05_Deel_V_Gisting/H9_Gisting/03_Warmte_koeling_en_druk.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+De warmte van de gist, de maat van de koelmantel en de druk na het sluiten van het ventiel.
+
+---
+
+### Rekenhulp gisting en bottelen voor de hobbybrouwer
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/05_Deel_V_Gisting/H9_Gisting/H_Rekenhulp_gisting_en_bottelen.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vijf rekenbladen met invulvelden: vergistingsgraad, warmte van het gistvat, bottelsuiker, verborgen suiker en druk in fles of fust.
 
 ---
 
