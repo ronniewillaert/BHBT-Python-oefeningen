@@ -23,3 +23,4 @@ de gedrukte QR-codes blijven werken. **Verwijder of hernoem nooit een map onder 
 | h3-3 | Hoofdstuk 3, Oefening 3 — Afeesten: enzymen, DMS-voorloper en kleur | [/q/h3-3/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h3-3/) |
 | h3-4 | Hoofdstuk 3, Oefening 4 — Moutanalyse en modificatie | [/q/h3-4/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h3-4/) |
 | h3-5 | Hoofdstuk 3, Oefening 5 — Van moutkwaliteit naar filtratiesnelheid | [/q/h3-5/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h3-5/) |
+| h3-hobby | Hoofdstuk 3, hobbyeditie — Rekenhulp voor mout en bier | [/q/h3-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h3-hobby/) |
