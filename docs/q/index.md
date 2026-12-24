@@ -31,6 +31,9 @@ de gedrukte QR-codes blijven werken. **Verwijder of hernoem nooit een map onder 
 | h5-1 | Hoofdstuk 5, Oefening 1 — Groei en suikeropname | [/q/h5-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h5-1/) |
 | h5-2 | Hoofdstuk 5, Oefening 2 — Alcoholvrij bier ontwerpen | [/q/h5-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h5-2/) |
 | h5-hobby | Hoofdstuk 5, hobbyeditie — Rekenhulp voor gist | [/q/h5-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h5-hobby/) |
+| h6-1 | Hoofdstuk 6, Oefening 1 — De maischtemperatuur optimaliseren | [/q/h6-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h6-1/) |
+| h6-2 | Hoofdstuk 6, Oefening 2 — De filterkuip simuleren | [/q/h6-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h6-2/) |
+| h6-hobby | Hoofdstuk 6, hobbyeditie — Rekenhulp voor maischen en spoelen | [/q/h6-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h6-hobby/) |
 | h9-1 | Hoofdstuk 9, Oefening 1 — Propagatie en hergebruik plannen | [/q/h9-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h9-1/) |
 | h9-2 | Hoofdstuk 9, Oefening 2 — Vergistingscurve en diacetylrust | [/q/h9-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h9-2/) |
 | h9-3 | Hoofdstuk 9, Oefening 3 — Warmte, koeling en CO₂-druk in een tank | [/q/h9-3/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h9-3/) |

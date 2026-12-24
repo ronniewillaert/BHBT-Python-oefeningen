@@ -252,6 +252,42 @@ Zes rekenbladen met invulvelden: pakjes, starter, gist uit de pot, vergistingsgr
 
 ---
 
+### Hoofdstuk 6 — Maischen en wortfiltratie
+
+De eerste notebook volgt de enzymen in de maische, de tweede het wort door het filterbed.
+
+---
+
+### 1. De maischtemperatuur optimaliseren
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H6_Maischen_Filtratie/01_Maischtemperatuur_optimaliseren.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Zetmeel, enzymen en suikers in de maische volgen, en het kortste schema zoeken dat de gewenste vergistingsgraad haalt.
+
+---
+
+### 2. De filterkuip simuleren
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H6_Maischen_Filtratie/02_Filterkuip_simuleren.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+De wet van Darcy met een bed dat dichtslaat: filtertijd, hakken, rendement en de beste belading.
+
+---
+
+### Rekenhulp maischen en spoelen voor de hobbybrouwer
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H6_Maischen_Filtratie/H_Rekenhulp_maischen_en_spoelen.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vijf rekenbladen met invulvelden: maischwater, een stap met kokend water, rendement, hoeveelheid mout en spoelwater.
+
+---
+
 ### Hoofdstuk 9 — Gisting en maturatie
 
 De eerste notebook plant de gist zelf, de twee andere volgen het bier in de tank.

@@ -84,8 +84,13 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 
 ### Deel III — Wortproductie
 
-#### Hoofdstuk 6 — Maischen & filtratie
-> *Notebooks in voorbereiding*
+#### Hoofdstuk 6 — Maischen en wortfiltratie
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [De maischtemperatuur optimaliseren](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H6_Maischen_Filtratie/01_Maischtemperatuur_optimaliseren.ipynb) | Zetmeel, enzymen en suikers in de maische volgen, en het kortste schema zoeken dat de gewenste vergistingsgraad haalt. |
+| 2 | [De filterkuip simuleren](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H6_Maischen_Filtratie/02_Filterkuip_simuleren.ipynb) | De wet van Darcy met een bed dat dichtslaat: filtertijd, hakken, rendement en de beste belading. |
+| Hobby | [Rekenhulp voor maischen en spoelen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H6_Maischen_Filtratie/H_Rekenhulp_maischen_en_spoelen.ipynb) | Vijf rekenbladen met invulvelden: maischwater, een stap met kokend water, rendement, hoeveelheid mout en spoelwater. |
 
 #### Hoofdstuk 7 — Koken & koelen
 > *Notebooks in voorbereiding*
