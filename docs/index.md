@@ -290,7 +290,7 @@ Vijf rekenbladen met invulvelden: maischwater, een stap met kokend water, rendem
 
 ### Hoofdstuk 9 — Gisting en maturatie
 
-De eerste notebook plant de gist zelf, de twee andere volgen het bier in de tank.
+De eerste notebook plant de gist zelf, de tweede en de derde volgen het bier in de tank, en de vierde vergelijkt batch met continue systemen.
 
 ---
 
@@ -321,6 +321,16 @@ Een curve aanpassen op metingen, en met een temperatuurprofiel het diacetyl en d
 </a>
 
 De warmte van de gist, de maat van de koelmantel en de druk na het sluiten van het ventiel.
+
+---
+
+### 4. Batch, roertank en teruggevoerde gist
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/05_Deel_V_Gisting/H9_Gisting/04_Batch_roertank_en_gistterugvoer.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Batch, roertanks en teruggevoerde gist vergelijken, het beste debiet kiezen en een voedingsschema voor fed-batch opstellen.
 
 ---
 

@@ -37,4 +37,5 @@ de gedrukte QR-codes blijven werken. **Verwijder of hernoem nooit een map onder 
 | h9-1 | Hoofdstuk 9, Oefening 1 — Propagatie en hergebruik plannen | [/q/h9-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h9-1/) |
 | h9-2 | Hoofdstuk 9, Oefening 2 — Vergistingscurve en diacetylrust | [/q/h9-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h9-2/) |
 | h9-3 | Hoofdstuk 9, Oefening 3 — Warmte, koeling en CO₂-druk in een tank | [/q/h9-3/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h9-3/) |
+| h9-4 | Hoofdstuk 9, Oefening 4 — Batch, roertank en teruggevoerde gist | [/q/h9-4/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h9-4/) |
 | h9-hobby | Hoofdstuk 9, hobbyeditie — Rekenhulp voor gisting en bottelen | [/q/h9-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h9-hobby/) |
