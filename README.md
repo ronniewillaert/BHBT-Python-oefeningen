@@ -92,8 +92,13 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [De filterkuip simuleren](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H6_Maischen_Filtratie/02_Filterkuip_simuleren.ipynb) | De wet van Darcy met een bed dat dichtslaat: filtertijd, hakken, rendement en de beste belading. |
 | Hobby | [Rekenhulp voor maischen en spoelen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H6_Maischen_Filtratie/H_Rekenhulp_maischen_en_spoelen.ipynb) | Vijf rekenbladen met invulvelden: maischwater, een stap met kokend water, rendement, hoeveelheid mout en spoelwater. |
 
-#### Hoofdstuk 7 — Koken & koelen
-> *Notebooks in voorbereiding*
+#### Hoofdstuk 7 — Wortkoken, warmebreukafscheiding en koeling
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Koeltijd en warmteflux van een platenkoeler](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H7_Koken_Koelen/01_Koeltijd_en_warmteflux.ipynb) | Een tegenstroomkoeler in stroken: eindtemperatuur, warm water, ijswater, aanslag en het DMS dat ontstaat terwijl het wort wacht. |
+| 2 | [Zuurstoftransfer in wort simuleren](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H7_Koken_Koelen/02_Zuurstoftransfer_in_wort.ipynb) | Bellen die oplossen in een leiding: druk, belgrootte, gasdebiet, en de keuze tussen lucht en zuivere zuurstof. |
+| Hobby | [Rekenhulp voor koken en koelen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H7_Koken_Koelen/H_Rekenhulp_koken_en_koelen.ipynb) | Vijf rekenbladen met invulvelden: volume en SG voor het koken, bijsturen, opwarmtijd, koeltijd en zuurstof. |
 
 ---
 

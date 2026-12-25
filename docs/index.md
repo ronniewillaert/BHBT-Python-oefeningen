@@ -288,6 +288,42 @@ Vijf rekenbladen met invulvelden: maischwater, een stap met kokend water, rendem
 
 ---
 
+### Hoofdstuk 7 — Wortkoken, warmebreukafscheiding en koeling
+
+De eerste notebook koelt het wort, de tweede geeft het zuurstof.
+
+---
+
+### 1. Koeltijd en warmteflux van een platenkoeler
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H7_Koken_Koelen/01_Koeltijd_en_warmteflux.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een tegenstroomkoeler in stroken: eindtemperatuur, warm water, ijswater, aanslag en het DMS dat ontstaat terwijl het wort wacht.
+
+---
+
+### 2. Zuurstoftransfer in wort simuleren
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H7_Koken_Koelen/02_Zuurstoftransfer_in_wort.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Bellen die oplossen in een leiding: druk, belgrootte, gasdebiet, en de keuze tussen lucht en zuivere zuurstof.
+
+---
+
+### Rekenhulp koken en koelen voor de hobbybrouwer
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H7_Koken_Koelen/H_Rekenhulp_koken_en_koelen.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vijf rekenbladen met invulvelden: volume en SG voor het koken, bijsturen, opwarmtijd, koeltijd en zuurstof.
+
+---
+
 ### Hoofdstuk 9 — Gisting en maturatie
 
 De eerste notebook plant de gist zelf, de tweede en de derde volgen het bier in de tank, en de vierde vergelijkt batch met continue systemen.
