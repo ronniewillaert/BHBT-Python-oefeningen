@@ -324,6 +324,42 @@ Vijf rekenbladen met invulvelden: volume en SG voor het koken, bijsturen, opwarm
 
 ---
 
+### Hoofdstuk 8 — Procescontrole, schaal en engineeringprincipes
+
+De eerste notebook houdt een gisttank op temperatuur, de tweede haalt alcohol uit bier.
+
+---
+
+### 1. Temperatuurregeling van een CCT simuleren
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/04_Deel_IV_Procescontrole/H8_Procescontrole_Schaal/01_Temperatuurregeling_CCT.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een gisttank met koelmantel en vertragingen: aan/uit tegenover PI, de juiste instelling, en wanneer de mantel te klein is.
+
+---
+
+### 2. Alcohol verwijderen: kolom of membraan?
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/04_Deel_IV_Procescontrole/H8_Procescontrole_Schaal/02_Alcohol_verwijderen.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vacuümkolom en omgekeerde osmose vergeleken op restalcohol, warmte, water en aroma.
+
+---
+
+### Rekenhulp meten, regelen en opschalen voor de hobbybrouwer
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/04_Deel_IV_Procescontrole/H8_Procescontrole_Schaal/H_Rekenhulp_meten_regelen_opschalen.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vijf rekenbladen met invulvelden: thermometer nakijken, recept opschalen, volume voor het koken, temperatuur in het gistvat en ijsflessen.
+
+---
+
 ### Hoofdstuk 9 — Gisting en maturatie
 
 De eerste notebook plant de gist zelf, de tweede en de derde volgen het bier in de tank, en de vierde vergelijkt batch met continue systemen.
