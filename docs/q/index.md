@@ -39,6 +39,8 @@ de gedrukte QR-codes blijven werken. **Verwijder of hernoem nooit een map onder 
 | h7-hobby | Hoofdstuk 7, hobbyeditie — Rekenhulp voor koken en koelen | [/q/h7-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h7-hobby/) |
 | h8-1 | Hoofdstuk 8, Oefening 1 — Temperatuurregeling van een CCT simuleren | [/q/h8-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h8-1/) |
 | h8-2 | Hoofdstuk 8, Oefening 2 — Alcohol verwijderen: kolom of membraan? | [/q/h8-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h8-2/) |
+| h8-3 | Hoofdstuk 8, Oefening 3 — Drie suikers: het model van Gee en Ramirez | [/q/h8-3/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h8-3/) |
+| h8-4 | Hoofdstuk 8, Oefening 4 — Bezonken of dood: waarom stopt een bovengisting? | [/q/h8-4/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h8-4/) |
 | h8-hobby | Hoofdstuk 8, hobbyeditie — Rekenhulp voor meten, regelen en opschalen | [/q/h8-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h8-hobby/) |
 | h9-1 | Hoofdstuk 9, Oefening 1 — Propagatie en hergebruik plannen | [/q/h9-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h9-1/) |
 | h9-2 | Hoofdstuk 9, Oefening 2 — Vergistingscurve en diacetylrust | [/q/h9-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h9-2/) |
