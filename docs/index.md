@@ -436,6 +436,42 @@ Vijf rekenbladen met invulvelden: vergistingsgraad, warmte van het gistvat, bott
 
 ---
 
+### Hoofdstuk 10 — Filtratie en stabilisatie
+
+De eerste notebook leest een drukcurve, de tweede ontwerpt een membraaninstallatie.
+
+---
+
+### 1. Een kieselguhrfiltratie ontleden
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H10_Filtratie_Stabilisatie/01_Kieselguhrfiltratie_ontleden.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een rechte door een echte drukcurve: de koekweerstand berekenen, het einde van de cyclus voorspellen, en debiet en dosering kiezen.
+
+---
+
+### 2. Een crossflowinstallatie ontwerpen
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H10_Filtratie_Stabilisatie/02_Crossflowinstallatie_ontwerpen.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een membraan dat vervuilt: terugspoelen, reinigen, de beste flux en het aantal modules.
+
+---
+
+### Rekenhulp helder bier voor de hobbybrouwer
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H10_Filtratie_Stabilisatie/H_Rekenhulp_helder_bier.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vijf rekenbladen met invulvelden: koude rust, gelatine, lucht in het gistvat, verlies en gist bij het bottelen, en de oorzaak van troebel bier.
+
+---
+
 ## Didactische positionering
 
 Deze repository bevat geen losse berekeningen.  

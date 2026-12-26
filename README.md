@@ -130,6 +130,18 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 
 ---
 
+### Deel VI — Downstream processing en kwaliteit
+
+#### Hoofdstuk 10 — Filtratie en stabilisatie
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Een kieselguhrfiltratie ontleden](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H10_Filtratie_Stabilisatie/01_Kieselguhrfiltratie_ontleden.ipynb) | Een rechte door een echte drukcurve: de koekweerstand berekenen, het einde van de cyclus voorspellen, en debiet en dosering kiezen. |
+| 2 | [Een crossflowinstallatie ontwerpen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H10_Filtratie_Stabilisatie/02_Crossflowinstallatie_ontwerpen.ipynb) | Een membraan dat vervuilt: terugspoelen, reinigen, de beste flux en het aantal modules. |
+| Hobby | [Rekenhulp voor helder bier](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H10_Filtratie_Stabilisatie/H_Rekenhulp_helder_bier.ipynb) | Vijf rekenbladen met invulvelden: koude rust, gelatine, lucht in het gistvat, verlies en gist bij het bottelen, en de oorzaak van troebel bier. |
+
+---
+
 ## Didactische filosofie
 
 Deze notebooks zijn geen kant-en-klare rekenmachines, maar **leeromgevingen** waarin je:
@@ -160,8 +172,10 @@ BHBT-Python-oefeningen/
 │   │   └── H7_Koken_Koelen/
 │   ├── 04_Deel_IV_Procescontrole/
 │   │   └── H8_Procescontrole_Schaal/
-│   └── 05_Deel_V_Gisting/
-│       └── H9_Gisting/
+│   ├── 05_Deel_V_Gisting/
+│   │   └── H9_Gisting/
+│   └── 06_Deel_VI_Downstream/
+│       └── H10_Filtratie_Stabilisatie/
 ├── data/
 ├── docs/
 ├── LICENSE
