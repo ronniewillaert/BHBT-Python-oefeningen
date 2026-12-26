@@ -104,8 +104,13 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 
 ### Deel IV — Procescontrole, schaal en engineering
 
-#### Hoofdstuk 8 — Procescontrole & schaal
-> *Notebooks in voorbereiding*
+#### Hoofdstuk 8 — Procescontrole, schaal en engineeringprincipes
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Temperatuurregeling van een CCT simuleren](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/04_Deel_IV_Procescontrole/H8_Procescontrole_Schaal/01_Temperatuurregeling_CCT.ipynb) | Een gisttank met koelmantel en vertragingen: aan/uit tegenover PI, de juiste instelling, en wanneer de mantel te klein is. |
+| 2 | [Alcohol verwijderen: kolom of membraan?](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/04_Deel_IV_Procescontrole/H8_Procescontrole_Schaal/02_Alcohol_verwijderen.ipynb) | Vacuümkolom en omgekeerde osmose vergeleken op restalcohol, warmte, water en aroma. |
+| Hobby | [Rekenhulp voor meten, regelen en opschalen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/04_Deel_IV_Procescontrole/H8_Procescontrole_Schaal/H_Rekenhulp_meten_regelen_opschalen.ipynb) | Vijf rekenbladen met invulvelden: thermometer nakijken, recept opschalen, volume voor het koken, temperatuur in het gistvat en ijsflessen. |
 
 ---
 
