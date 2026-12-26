@@ -326,7 +326,7 @@ Vijf rekenbladen met invulvelden: volume en SG voor het koken, bijsturen, opwarm
 
 ### Hoofdstuk 8 — Procescontrole, schaal en engineeringprincipes
 
-De eerste notebook houdt een gisttank op temperatuur, de tweede haalt alcohol uit bier.
+De eerste notebook houdt een gisttank op temperatuur, de tweede haalt alcohol uit bier. De derde en de vierde rekenen met modellen van de gisting.
 
 ---
 
@@ -347,6 +347,26 @@ Een gisttank met koelmantel en vertragingen: aan/uit tegenover PI, de juiste ins
 </a>
 
 Vacuümkolom en omgekeerde osmose vergeleken op restalcohol, warmte, water en aroma.
+
+---
+
+### 3. Drie suikers: het model van Gee en Ramirez
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/04_Deel_IV_Procescontrole/H8_Procescontrole_Schaal/03_Drie_suikers_Gee_Ramirez.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Glucose, maltose en maltotriose verdwijnen elk met een eigen snelheid: het effect van suikerprofiel, temperatuur, entdosis en stam.
+
+---
+
+### 4. Bezonken of dood: waarom stopt een bovengisting?
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/04_Deel_IV_Procescontrole/H8_Procescontrole_Schaal/04_Bovengist_bezonken_of_dood.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een gistbalans met bezinking naast echte metingen, en waarom zwevende gist geen afsterving bewijst.
 
 ---
 
