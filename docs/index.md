@@ -472,6 +472,42 @@ Vijf rekenbladen met invulvelden: koude rust, gelatine, lucht in het gistvat, ve
 
 ---
 
+### Hoofdstuk 11 — Afvullen, verpakken en pasteurisatie
+
+De eerste notebook volgt een fles door de tunnelpasteur, de tweede volgt de zuurstof in de fles.
+
+---
+
+### 1. Een tunnelpasteur narekenen
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H11_Afvullen_Pasteurisatie/01_Tunnelpasteur_narekenen.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Van sproeiwater naar pasteurisatie-eenheden: het effect van één graad, een stilstand en de z-waarde.
+
+---
+
+### 2. Zuurstof in de fles
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H11_Afvullen_Pasteurisatie/02_Zuurstof_in_de_fles.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een balans over de lucht en de zuurstof: een tweede evacuatie, zuiverder gas of andere doppen?
+
+---
+
+### Rekenhulp bottelen en tappen voor de hobbybrouwer
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H11_Afvullen_Pasteurisatie/H_Rekenhulp_bottelen_tappen.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vijf rekenbladen met invulvelden: flessen en suiker, zuurstof in de hals, houdbaarheid, druk en slang van een vaatje, en de oorzaak van een flesprobleem.
+
+---
+
 ## Didactische positionering
 
 Deze repository bevat geen losse berekeningen.  

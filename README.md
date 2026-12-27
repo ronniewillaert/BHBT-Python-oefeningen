@@ -140,6 +140,14 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [Een crossflowinstallatie ontwerpen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H10_Filtratie_Stabilisatie/02_Crossflowinstallatie_ontwerpen.ipynb) | Een membraan dat vervuilt: terugspoelen, reinigen, de beste flux en het aantal modules. |
 | Hobby | [Rekenhulp voor helder bier](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H10_Filtratie_Stabilisatie/H_Rekenhulp_helder_bier.ipynb) | Vijf rekenbladen met invulvelden: koude rust, gelatine, lucht in het gistvat, verlies en gist bij het bottelen, en de oorzaak van troebel bier. |
 
+#### Hoofdstuk 11 — Afvullen, verpakken en pasteurisatie
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Een tunnelpasteur narekenen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H11_Afvullen_Pasteurisatie/01_Tunnelpasteur_narekenen.ipynb) | Van sproeiwater naar pasteurisatie-eenheden: het effect van één graad, een stilstand en de z-waarde. |
+| 2 | [Zuurstof in de fles](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H11_Afvullen_Pasteurisatie/02_Zuurstof_in_de_fles.ipynb) | Een balans over de lucht en de zuurstof: een tweede evacuatie, zuiverder gas of andere doppen? |
+| Hobby | [Rekenhulp voor bottelen en tappen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H11_Afvullen_Pasteurisatie/H_Rekenhulp_bottelen_tappen.ipynb) | Vijf rekenbladen met invulvelden: flessen en suiker, zuurstof in de hals, houdbaarheid, druk en slang van een vaatje, en de oorzaak van een flesprobleem. |
+
 ---
 
 ## Didactische filosofie
@@ -175,7 +183,8 @@ BHBT-Python-oefeningen/
 │   ├── 05_Deel_V_Gisting/
 │   │   └── H9_Gisting/
 │   └── 06_Deel_VI_Downstream/
-│       └── H10_Filtratie_Stabilisatie/
+│       ├── H10_Filtratie_Stabilisatie/
+│       └── H11_Afvullen_Pasteurisatie/
 ├── data/
 ├── docs/
 ├── LICENSE
