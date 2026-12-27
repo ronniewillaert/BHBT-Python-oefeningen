@@ -50,3 +50,6 @@ de gedrukte QR-codes blijven werken. **Verwijder of hernoem nooit een map onder 
 | h10-1 | Hoofdstuk 10, Oefening 1 — Een kieselguhrfiltratie ontleden | [/q/h10-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h10-1/) |
 | h10-2 | Hoofdstuk 10, Oefening 2 — Een crossflowinstallatie ontwerpen | [/q/h10-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h10-2/) |
 | h10-hobby | Hoofdstuk 10, hobbyeditie — Rekenhulp voor helder bier | [/q/h10-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h10-hobby/) |
+| h11-1 | Hoofdstuk 11, Oefening 1 — Een tunnelpasteur narekenen | [/q/h11-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h11-1/) |
+| h11-2 | Hoofdstuk 11, Oefening 2 — Zuurstof in de fles | [/q/h11-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h11-2/) |
+| h11-hobby | Hoofdstuk 11, hobbyeditie — Rekenhulp voor bottelen en tappen | [/q/h11-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h11-hobby/) |
