@@ -148,6 +148,14 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [Zuurstof in de fles](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H11_Afvullen_Pasteurisatie/02_Zuurstof_in_de_fles.ipynb) | Een balans over de lucht en de zuurstof: een tweede evacuatie, zuiverder gas of andere doppen? |
 | Hobby | [Rekenhulp voor bottelen en tappen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H11_Afvullen_Pasteurisatie/H_Rekenhulp_bottelen_tappen.ipynb) | Vijf rekenbladen met invulvelden: flessen en suiker, zuurstof in de hals, houdbaarheid, druk en slang van een vaatje, en de oorzaak van een flesprobleem. |
 
+#### Hoofdstuk 12 — Reiniging en desinfectie
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Een CIP-programma goedkoper maken](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H12_Reiniging_Desinfectie/01_CIP_programma_goedkoper.ipynb) | Tijd, water, warmte en loog afwegen: warmer reinigen, sterkere loog of spoelen in stoten? |
+| 2 | [Van spoelwater naar biogas](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H12_Reiniging_Desinfectie/02_Van_spoelwater_naar_biogas.ipynb) | Een balans over acht deelstromen afvalwater: water besparen, minder bier verliezen, de buffertank en biogas. |
+| Hobby | [Rekenhulp voor schoonmaken en ontsmetten](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H12_Reiniging_Desinfectie/H_Rekenhulp_schoonmaken.ipynb) | Vijf rekenbladen met invulvelden: hoeveel middel, hoe goed spoelen, weekwater mengen, waterverbruik, en de vuile plek zoeken. |
+
 ---
 
 ## Didactische filosofie
@@ -184,7 +192,8 @@ BHBT-Python-oefeningen/
 │   │   └── H9_Gisting/
 │   └── 06_Deel_VI_Downstream/
 │       ├── H10_Filtratie_Stabilisatie/
-│       └── H11_Afvullen_Pasteurisatie/
+│       ├── H11_Afvullen_Pasteurisatie/
+│       └── H12_Reiniging_Desinfectie/
 ├── data/
 ├── docs/
 ├── LICENSE
