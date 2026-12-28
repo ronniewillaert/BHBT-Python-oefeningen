@@ -53,3 +53,6 @@ de gedrukte QR-codes blijven werken. **Verwijder of hernoem nooit een map onder 
 | h11-1 | Hoofdstuk 11, Oefening 1 — Een tunnelpasteur narekenen | [/q/h11-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h11-1/) |
 | h11-2 | Hoofdstuk 11, Oefening 2 — Zuurstof in de fles | [/q/h11-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h11-2/) |
 | h11-hobby | Hoofdstuk 11, hobbyeditie — Rekenhulp voor bottelen en tappen | [/q/h11-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h11-hobby/) |
+| h12-1 | Hoofdstuk 12, Oefening 1 — Een CIP-programma goedkoper maken | [/q/h12-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h12-1/) |
+| h12-2 | Hoofdstuk 12, Oefening 2 — Van spoelwater naar biogas | [/q/h12-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h12-2/) |
+| h12-hobby | Hoofdstuk 12, hobbyeditie — Rekenhulp voor schoonmaken en ontsmetten | [/q/h12-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h12-hobby/) |

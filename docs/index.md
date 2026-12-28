@@ -508,6 +508,42 @@ Vijf rekenbladen met invulvelden: flessen en suiker, zuurstof in de hals, houdba
 
 ---
 
+### Hoofdstuk 12 — Reiniging en desinfectie
+
+De eerste notebook zoekt het goedkoopste reinigingsprogramma, de tweede volgt het vuil tot in de zuivering.
+
+---
+
+### 1. Een CIP-programma goedkoper maken
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H12_Reiniging_Desinfectie/01_CIP_programma_goedkoper.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Tijd, water, warmte en loog afwegen: warmer reinigen, sterkere loog of spoelen in stoten?
+
+---
+
+### 2. Van spoelwater naar biogas
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H12_Reiniging_Desinfectie/02_Van_spoelwater_naar_biogas.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een balans over acht deelstromen afvalwater: water besparen, minder bier verliezen, de buffertank en biogas.
+
+---
+
+### Rekenhulp schoonmaken en ontsmetten voor de hobbybrouwer
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H12_Reiniging_Desinfectie/H_Rekenhulp_schoonmaken.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vijf rekenbladen met invulvelden: hoeveel middel, hoe goed spoelen, weekwater mengen, waterverbruik, en de vuile plek zoeken.
+
+---
+
 ## Didactische positionering
 
 Deze repository bevat geen losse berekeningen.  
