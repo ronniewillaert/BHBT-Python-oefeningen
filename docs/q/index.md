@@ -56,3 +56,6 @@ de gedrukte QR-codes blijven werken. **Verwijder of hernoem nooit een map onder 
 | h12-1 | Hoofdstuk 12, Oefening 1 — Een CIP-programma goedkoper maken | [/q/h12-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h12-1/) |
 | h12-2 | Hoofdstuk 12, Oefening 2 — Van spoelwater naar biogas | [/q/h12-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h12-2/) |
 | h12-hobby | Hoofdstuk 12, hobbyeditie — Rekenhulp voor schoonmaken en ontsmetten | [/q/h12-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h12-hobby/) |
+| h13-1 | Hoofdstuk 13, Oefening 1 — Hoeveel monsters zijn genoeg? | [/q/h13-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h13-1/) |
+| h13-2 | Hoofdstuk 13, Oefening 2 — Ruis of signaal? Een regelkaart lezen | [/q/h13-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h13-2/) |
+| h13-hobby | Hoofdstuk 13, hobbyeditie — Rekenhulp: houdt mijn bier het vol? | [/q/h13-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h13-hobby/) |

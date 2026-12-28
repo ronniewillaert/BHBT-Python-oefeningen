@@ -156,6 +156,14 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [Van spoelwater naar biogas](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H12_Reiniging_Desinfectie/02_Van_spoelwater_naar_biogas.ipynb) | Een balans over acht deelstromen afvalwater: water besparen, minder bier verliezen, de buffertank en biogas. |
 | Hobby | [Rekenhulp voor schoonmaken en ontsmetten](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H12_Reiniging_Desinfectie/H_Rekenhulp_schoonmaken.ipynb) | Vijf rekenbladen met invulvelden: hoeveel middel, hoe goed spoelen, weekwater mengen, waterverbruik, en de vuile plek zoeken. |
 
+#### Hoofdstuk 13 — Microbiologische controle en kwaliteitszorg
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Hoeveel monsters zijn genoeg?](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H13_Microbiologie_Kwaliteit/01_Hoeveel_monsters_zijn_genoeg.ipynb) | Kansrekening voor het labo: vindt een plaat of een steekproef van flessen de besmetting, en na hoeveel dagen wordt een fles troebel? |
+| 2 | [Ruis of signaal? Een regelkaart lezen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H13_Microbiologie_Kwaliteit/02_Ruis_of_signaal_regelkaart.ipynb) | Een regelkaart met drie alarmregels, valse alarmen en procescapabiliteit voor de CO₂ in de fles. |
+| Hobby | [Rekenhulp: houdt mijn bier het vol?](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H13_Microbiologie_Kwaliteit/H_Rekenhulp_houdt_mijn_bier_het_vol.ipynb) | Vier onderdelen met invulvelden: hoe kwetsbaar is je recept, tijd tot troebel bier, druk in de fles, en de schuldige achter een foute smaak. |
+
 ---
 
 ## Didactische filosofie
@@ -193,7 +201,8 @@ BHBT-Python-oefeningen/
 │   └── 06_Deel_VI_Downstream/
 │       ├── H10_Filtratie_Stabilisatie/
 │       ├── H11_Afvullen_Pasteurisatie/
-│       └── H12_Reiniging_Desinfectie/
+│       ├── H12_Reiniging_Desinfectie/
+│       └── H13_Microbiologie_Kwaliteit/
 ├── data/
 ├── docs/
 ├── LICENSE
