@@ -544,6 +544,42 @@ Vijf rekenbladen met invulvelden: hoeveel middel, hoe goed spoelen, weekwater me
 
 ---
 
+### Hoofdstuk 13 — Microbiologische controle en kwaliteitszorg
+
+De eerste notebook rekent uit wat een steekproef bewijst, de tweede leert ruis van signaal onderscheiden op een regelkaart.
+
+---
+
+### 1. Hoeveel monsters zijn genoeg?
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H13_Microbiologie_Kwaliteit/01_Hoeveel_monsters_zijn_genoeg.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Kansrekening voor het labo: vindt een plaat of een steekproef van flessen de besmetting, en na hoeveel dagen wordt een fles troebel?
+
+---
+
+### 2. Ruis of signaal? Een regelkaart lezen
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H13_Microbiologie_Kwaliteit/02_Ruis_of_signaal_regelkaart.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een regelkaart met drie alarmregels, valse alarmen en procescapabiliteit voor de CO₂ in de fles.
+
+---
+
+### Rekenhulp voor de hobbybrouwer: houdt mijn bier het vol?
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H13_Microbiologie_Kwaliteit/H_Rekenhulp_houdt_mijn_bier_het_vol.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vier onderdelen met invulvelden: hoe kwetsbaar is je recept, tijd tot troebel bier, druk in de fles, en de schuldige achter een foute smaak.
+
+---
+
 ## Didactische positionering
 
 Deze repository bevat geen losse berekeningen.  
