@@ -580,6 +580,42 @@ Vier onderdelen met invulvelden: hoe kwetsbaar is je recept, tijd tot troebel bi
 
 ---
 
+### Hoofdstuk 14 — Historische ontwikkeling van het brouwproces
+
+De eerste notebook rekent na waarom de brouwer bij de batch bleef, de tweede vergelijkt ijs met de koelmachine.
+
+---
+
+### 1. Waarom won de batch?
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H14_Historiek/01_Waarom_won_de_batch.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Batch tegenover continu: reactorvolume, mengbier bij een wissel van bier, en de tijd tot een wilde gist de tank overneemt.
+
+---
+
+### 2. IJs of machine? Koude en schaal in 1880
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H14_Historiek/02_IJs_of_machine.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Hoeveel ijs of steenkool vraagt een lagerbier, en vanaf welke schaal kan een gistvat niet meer zonder koeling?
+
+---
+
+### Rekenhulp voor de hobbybrouwer: brouw zoals vroeger
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H14_Historiek/H_Rekenhulp_brouw_zoals_vroeger.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vier onderdelen met invulvelden: kokend en koud water mengen, twee bieren uit één storting, een oud recept omrekenen naar jouw ketel, en ijs om af te koelen.
+
+---
+
 ## Didactische positionering
 
 Deze repository bevat geen losse berekeningen.  

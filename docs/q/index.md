@@ -59,3 +59,6 @@ de gedrukte QR-codes blijven werken. **Verwijder of hernoem nooit een map onder 
 | h13-1 | Hoofdstuk 13, Oefening 1 — Hoeveel monsters zijn genoeg? | [/q/h13-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h13-1/) |
 | h13-2 | Hoofdstuk 13, Oefening 2 — Ruis of signaal? Een regelkaart lezen | [/q/h13-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h13-2/) |
 | h13-hobby | Hoofdstuk 13, hobbyeditie — Rekenhulp: houdt mijn bier het vol? | [/q/h13-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h13-hobby/) |
+| h14-1 | Hoofdstuk 14, Oefening 1 — Waarom won de batch? | [/q/h14-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h14-1/) |
+| h14-2 | Hoofdstuk 14, Oefening 2 — IJs of machine? Koude en schaal in 1880 | [/q/h14-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h14-2/) |
+| h14-hobby | Hoofdstuk 14, hobbyeditie — Rekenhulp: brouw zoals vroeger | [/q/h14-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h14-hobby/) |
