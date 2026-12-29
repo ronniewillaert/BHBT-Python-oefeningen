@@ -164,6 +164,14 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [Ruis of signaal? Een regelkaart lezen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H13_Microbiologie_Kwaliteit/02_Ruis_of_signaal_regelkaart.ipynb) | Een regelkaart met drie alarmregels, valse alarmen en procescapabiliteit voor de CO₂ in de fles. |
 | Hobby | [Rekenhulp: houdt mijn bier het vol?](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H13_Microbiologie_Kwaliteit/H_Rekenhulp_houdt_mijn_bier_het_vol.ipynb) | Vier onderdelen met invulvelden: hoe kwetsbaar is je recept, tijd tot troebel bier, druk in de fles, en de schuldige achter een foute smaak. |
 
+#### Hoofdstuk 14 — Historische ontwikkeling van het brouwproces
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Waarom won de batch?](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H14_Historiek/01_Waarom_won_de_batch.ipynb) | Batch tegenover continu: reactorvolume, mengbier bij een wissel van bier, en de tijd tot een wilde gist de tank overneemt. |
+| 2 | [IJs of machine? Koude en schaal in 1880](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H14_Historiek/02_IJs_of_machine.ipynb) | Hoeveel ijs of steenkool vraagt een lagerbier, en vanaf welke schaal kan een gistvat niet meer zonder koeling? |
+| Hobby | [Rekenhulp: brouw zoals vroeger](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H14_Historiek/H_Rekenhulp_brouw_zoals_vroeger.ipynb) | Vier onderdelen met invulvelden: kokend en koud water mengen, twee bieren uit één storting, een oud recept omrekenen naar jouw ketel, en ijs om af te koelen. |
+
 ---
 
 ## Didactische filosofie
@@ -198,11 +206,13 @@ BHBT-Python-oefeningen/
 │   │   └── H8_Procescontrole_Schaal/
 │   ├── 05_Deel_V_Gisting/
 │   │   └── H9_Gisting/
-│   └── 06_Deel_VI_Downstream/
-│       ├── H10_Filtratie_Stabilisatie/
-│       ├── H11_Afvullen_Pasteurisatie/
-│       ├── H12_Reiniging_Desinfectie/
-│       └── H13_Microbiologie_Kwaliteit/
+│   ├── 06_Deel_VI_Downstream/
+│   │   ├── H10_Filtratie_Stabilisatie/
+│   │   ├── H11_Afvullen_Pasteurisatie/
+│   │   ├── H12_Reiniging_Desinfectie/
+│   │   └── H13_Microbiologie_Kwaliteit/
+│   └── 07_Deel_VII_Historiek_Stijlen/
+│       └── H14_Historiek/
 ├── data/
 ├── docs/
 ├── LICENSE
