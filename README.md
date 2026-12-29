@@ -172,6 +172,14 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [IJs of machine? Koude en schaal in 1880](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H14_Historiek/02_IJs_of_machine.ipynb) | Hoeveel ijs of steenkool vraagt een lagerbier, en vanaf welke schaal kan een gistvat niet meer zonder koeling? |
 | Hobby | [Rekenhulp: brouw zoals vroeger](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H14_Historiek/H_Rekenhulp_brouw_zoals_vroeger.ipynb) | Vier onderdelen met invulvelden: kokend en koud water mengen, twee bieren uit één storting, een oud recept omrekenen naar jouw ketel, en ijs om af te koelen. |
 
+#### Hoofdstuk 15 — Belgische bierstijlen en brouwschema's
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Teken je eigen stijlkaart](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H15_Bierstijlen/01_Teken_je_eigen_stijlkaart.ipynb) | Zet veertien Belgische bierstijlen op een kaart, eerst volgens kleur en alcohol, dan met zes eigenschappen tegelijk, en zoek de stijl die het dichtst bij je eigen bier ligt. |
+| 2 | [Van stijl naar brouwfiche](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H15_Bierstijlen/02_Van_stijl_naar_brouwfiche.ipynb) | Reken een brouwschema om naar je eigen volume en rendement, en zie wat stamwort, suiker en maischtemperatuur met het bier doen. |
+| Hobby | [Rekenhulp: jouw recept, jouw ketel](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H15_Bierstijlen/H_Rekenhulp_jouw_recept_jouw_ketel.ipynb) | Vier onderdelen met invulvelden: een Belgisch recept voor jouw ketel, andere hop gebruiken, alcohol berekenen, en suiker voor de fles. |
+
 ---
 
 ## Didactische filosofie
@@ -212,7 +220,8 @@ BHBT-Python-oefeningen/
 │   │   ├── H12_Reiniging_Desinfectie/
 │   │   └── H13_Microbiologie_Kwaliteit/
 │   └── 07_Deel_VII_Historiek_Stijlen/
-│       └── H14_Historiek/
+│       ├── H14_Historiek/
+│       └── H15_Bierstijlen/
 ├── data/
 ├── docs/
 ├── LICENSE

@@ -62,3 +62,6 @@ de gedrukte QR-codes blijven werken. **Verwijder of hernoem nooit een map onder 
 | h14-1 | Hoofdstuk 14, Oefening 1 — Waarom won de batch? | [/q/h14-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h14-1/) |
 | h14-2 | Hoofdstuk 14, Oefening 2 — IJs of machine? Koude en schaal in 1880 | [/q/h14-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h14-2/) |
 | h14-hobby | Hoofdstuk 14, hobbyeditie — Rekenhulp: brouw zoals vroeger | [/q/h14-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h14-hobby/) |
+| h15-1 | Hoofdstuk 15, Oefening 1 — Teken je eigen stijlkaart | [/q/h15-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h15-1/) |
+| h15-2 | Hoofdstuk 15, Oefening 2 — Van stijl naar brouwfiche | [/q/h15-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h15-2/) |
+| h15-hobby | Hoofdstuk 15, hobbyeditie — Rekenhulp: jouw recept, jouw ketel | [/q/h15-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h15-hobby/) |

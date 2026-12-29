@@ -616,6 +616,42 @@ Vier onderdelen met invulvelden: kokend en koud water mengen, twee bieren uit é
 
 ---
 
+### Hoofdstuk 15 — Belgische bierstijlen en brouwschema's
+
+De eerste notebook zet de bierstijlen op een kaart, de tweede bouwt een brouwschema voor je eigen brouwzaal.
+
+---
+
+### 1. Teken je eigen stijlkaart
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H15_Bierstijlen/01_Teken_je_eigen_stijlkaart.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Zet veertien Belgische bierstijlen op een kaart, eerst volgens kleur en alcohol, dan met zes eigenschappen tegelijk, en zoek de stijl die het dichtst bij je eigen bier ligt.
+
+---
+
+### 2. Van stijl naar brouwfiche
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H15_Bierstijlen/02_Van_stijl_naar_brouwfiche.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Reken een brouwschema om naar je eigen volume en rendement, en zie wat stamwort, suiker en maischtemperatuur met het bier doen.
+
+---
+
+### Rekenhulp voor de hobbybrouwer: jouw recept, jouw ketel
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H15_Bierstijlen/H_Rekenhulp_jouw_recept_jouw_ketel.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vier onderdelen met invulvelden: een Belgisch recept voor jouw ketel, andere hop gebruiken, alcohol berekenen, en suiker voor de fles.
+
+---
+
 ## Didactische positionering
 
 Deze repository bevat geen losse berekeningen.  
