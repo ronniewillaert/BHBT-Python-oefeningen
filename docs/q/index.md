@@ -71,4 +71,5 @@ De codes `h6` tot `h15` gebruiken nog het oude hoofdstuknummer: `h6-1` hoort nu 
 | h15-2 | Hoofdstuk 16, Oefening 2 — Van stijl naar brouwfiche | [/q/h15-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h15-2/) |
 | h15-hobby | Hoofdstuk 16, hobbyeditie — Rekenhulp: jouw recept, jouw ketel | [/q/h15-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h15-hobby/) |
 | h17-1 | Hoofdstuk 17, Oefening 1 — Hoeveel proevers heb ik nodig? | [/q/h17-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h17-1/) |
+| h17-2 | Hoofdstuk 17, Oefening 2 — Tien bieren op één kaart | [/q/h17-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h17-2/) |
 | h17-hobby | Hoofdstuk 17, hobbyeditie — Rekenhulp: ik en mijn proefpanel | [/q/h17-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h17-hobby/) |

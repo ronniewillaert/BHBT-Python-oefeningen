@@ -690,7 +690,7 @@ Vier onderdelen met invulvelden: een Belgisch recept voor jouw ketel (veertien s
 
 ### Hoofdstuk 17 — Sensorische eigenschappen en degustatie
 
-De notebook toont wat een proefpanel wel en niet kan bewijzen.
+De eerste notebook toont wat een proefpanel wel en niet kan bewijzen, de tweede vat panelscores samen op één kaart.
 
 ---
 
@@ -701,6 +701,16 @@ De notebook toont wat een proefpanel wel en niet kan bewijzen.
 </a>
 
 Een driehoeksproef ontwerpen: hoeveel juiste antwoorden zijn meer dan toeval, en hoeveel proevers vinden een echt verschil?
+
+---
+
+### 2. Tien bieren op één kaart
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H17_Sensoriek/02_Tien_bieren_op_een_kaart.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een eenvoudige hoofdcomponentenanalyse (PCA): zet panelscores van vijf pilsen en vijf light bieren op één kaart, en leg je eigen bier ernaast. Gegevens: Malfliet et al. (2009).
 
 ---
 
