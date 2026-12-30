@@ -188,6 +188,13 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [Van stijl naar brouwfiche](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H15_Bierstijlen/02_Van_stijl_naar_brouwfiche.ipynb) | Reken een brouwschema om naar je eigen volume en rendement, en zie wat stamwort, suiker en maischtemperatuur met het bier doen. |
 | Hobby | [Rekenhulp: jouw recept, jouw ketel](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H15_Bierstijlen/H_Rekenhulp_jouw_recept_jouw_ketel.ipynb) | Vier onderdelen met invulvelden: een Belgisch recept voor jouw ketel (veertien stijlen en zes varianten), andere hop gebruiken, alcohol berekenen, en suiker voor de fles. |
 
+#### Hoofdstuk 17 — Sensorische eigenschappen en degustatie
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Hoeveel proevers heb ik nodig?](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H17_Sensoriek/01_Hoeveel_proevers_heb_ik_nodig.ipynb) | Een driehoeksproef ontwerpen: hoeveel juiste antwoorden zijn meer dan toeval, en hoeveel proevers vinden een echt verschil? |
+| Hobby | [Rekenhulp: ik en mijn proefpanel](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H17_Sensoriek/H_Rekenhulp_ik_en_mijn_proefpanel.ipynb) | Vier onderdelen met invulvelden: is je driehoeksproef echt of toeval, hoeveel alcohol zit er in je proefavond, hoe lang blijft je bier op zijn best, en een smaakspin van twee bieren. |
+
 ---
 
 ## Didactische filosofie
@@ -205,7 +212,7 @@ De rode draad is het **systeemdenken** uit Hoofdstuk 1: brouwen als een gekoppel
 
 ## Mapstructuur
 
-De mapnamen gebruiken nog de oude hoofdstuknummers: de map `H6_…` hoort bij Hoofdstuk 7, `H7_…` bij Hoofdstuk 8, en zo verder tot `H15_…` bij Hoofdstuk 16. De map `H6T_Toevoegingen` hoort bij Hoofdstuk 6. Zo blijven de bestaande links en QR-codes werken.
+De mapnamen gebruiken nog de oude hoofdstuknummers: de map `H6_…` hoort bij Hoofdstuk 7, `H7_…` bij Hoofdstuk 8, en zo verder tot `H15_…` bij Hoofdstuk 16. De map `H6T_Toevoegingen` hoort bij Hoofdstuk 6, de map `H17_Sensoriek` bij Hoofdstuk 17. Zo blijven de bestaande links en QR-codes werken.
 
 ```
 BHBT-Python-oefeningen/
@@ -232,7 +239,8 @@ BHBT-Python-oefeningen/
 │   │   └── H13_Microbiologie_Kwaliteit/
 │   └── 07_Deel_VII_Historiek_Stijlen/
 │       ├── H14_Historiek/
-│       └── H15_Bierstijlen/
+│       ├── H15_Bierstijlen/
+│       └── H17_Sensoriek/
 ├── data/
 ├── docs/
 ├── LICENSE
