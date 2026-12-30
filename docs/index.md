@@ -688,6 +688,32 @@ Vier onderdelen met invulvelden: een Belgisch recept voor jouw ketel (veertien s
 
 ---
 
+### Hoofdstuk 17 — Sensorische eigenschappen en degustatie
+
+De notebook toont wat een proefpanel wel en niet kan bewijzen.
+
+---
+
+### 1. Hoeveel proevers heb ik nodig?
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H17_Sensoriek/01_Hoeveel_proevers_heb_ik_nodig.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een driehoeksproef ontwerpen: hoeveel juiste antwoorden zijn meer dan toeval, en hoeveel proevers vinden een echt verschil?
+
+---
+
+### Rekenhulp voor de hobbybrouwer: ik en mijn proefpanel
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H17_Sensoriek/H_Rekenhulp_ik_en_mijn_proefpanel.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vier onderdelen met invulvelden: is je driehoeksproef echt of toeval, hoeveel alcohol zit er in je proefavond, hoe lang blijft je bier op zijn best, en een smaakspin van twee bieren.
+
+---
+
 ## Didactische positionering
 
 Deze repository bevat geen losse berekeningen.  
