@@ -31,6 +31,9 @@ de gedrukte QR-codes blijven werken. **Verwijder of hernoem nooit een map onder 
 | h5-1 | Hoofdstuk 5, Oefening 1 — Groei en suikeropname | [/q/h5-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h5-1/) |
 | h5-2 | Hoofdstuk 5, Oefening 2 — Alcoholvrij bier ontwerpen | [/q/h5-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h5-2/) |
 | h5-hobby | Hoofdstuk 5, hobbyeditie — Rekenhulp voor gist | [/q/h5-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h5-hobby/) |
+| h6t-1 | Toevoegingen, Oefening 1 — Hoeveel mout mag ik vervangen? | [/q/h6t-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h6t-1/) |
+| h6t-2 | Toevoegingen, Oefening 2 — Een kriek zonder verrassingen | [/q/h6t-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h6t-2/) |
+| h6t-hobby | Toevoegingen, hobbyeditie — Rekenhulp: wat doet deze extra met mijn bier? | [/q/h6t-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h6t-hobby/) |
 | h6-1 | Hoofdstuk 6, Oefening 1 — De maischtemperatuur optimaliseren | [/q/h6-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h6-1/) |
 | h6-2 | Hoofdstuk 6, Oefening 2 — De filterkuip simuleren | [/q/h6-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h6-2/) |
 | h6-hobby | Hoofdstuk 6, hobbyeditie — Rekenhulp voor maischen en spoelen | [/q/h6-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h6-hobby/) |

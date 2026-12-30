@@ -80,6 +80,14 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [Alcoholvrij bier ontwerpen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/02_Alcoholvrij_bier.ipynb) | Van suikerprofiel en gistsoort naar alcoholgehalte, met een Monte Carlo-simulatie van de veiligheidsmarge. |
 | Hobby | [Rekenhulp voor gist](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/H_Rekenhulp_gist.ipynb) | Zes rekenbladen met invulvelden: pakjes, starter, gist uit de pot, vergistingsgraad, een andere gist en CO₂ in de kelder. |
 
+#### Toevoegingen: graan, suiker, kleurkaramel, kruiden en fruit
+
+| # | Notebook | Beschrijving |
+|---|----------|--------------|
+| 1 | [Hoeveel mout mag ik vervangen?](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H6T_Toevoegingen/01_Hoeveel_mout_mag_ik_vervangen.ipynb) | Een storting met maïs of suiker berekenen: massa's, alcohol, restextract en genoeg stikstof voor de gist. |
+| 2 | [Een kriek zonder verrassingen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H6T_Toevoegingen/02_Een_kriek_zonder_verrassingen.ipynb) | Een fruitbier ontwerpen: alcohol na de fruitgift, druk in de fles en verlies van de rode kleur. |
+| Hobby | [Rekenhulp: wat doet deze extra met mijn bier?](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H6T_Toevoegingen/H_Rekenhulp_wat_doet_deze_extra.ipynb) | Vier onderdelen met invulvelden: suiker in je recept, kruiden van proefglas naar ketel, fruit in je bier, en druk in de fles. |
+
 ---
 
 ### Deel III — Wortproductie
@@ -206,7 +214,8 @@ BHBT-Python-oefeningen/
 │   │   ├── H2_Water/          ← 6 notebooks
 │   │   ├── H3_Mout/
 │   │   ├── H4_Hop/
-│   │   └── H5_Gist/
+│   │   ├── H5_Gist/
+│   │   └── H6T_Toevoegingen/
 │   ├── 03_Deel_III_Wortproductie/
 │   │   ├── H6_Maischen_Filtratie/
 │   │   └── H7_Koken_Koelen/
