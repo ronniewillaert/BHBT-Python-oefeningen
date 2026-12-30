@@ -80,7 +80,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [Alcoholvrij bier ontwerpen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/02_Alcoholvrij_bier.ipynb) | Van suikerprofiel en gistsoort naar alcoholgehalte, met een Monte Carlo-simulatie van de veiligheidsmarge. |
 | Hobby | [Rekenhulp voor gist](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/H_Rekenhulp_gist.ipynb) | Zes rekenbladen met invulvelden: pakjes, starter, gist uit de pot, vergistingsgraad, een andere gist en CO₂ in de kelder. |
 
-#### Toevoegingen: graan, suiker, kleurkaramel, kruiden en fruit
+#### Hoofdstuk 6 — Toevoegingen: graan, suiker, kleurkaramel, kruiden en fruit
 
 | # | Notebook | Beschrijving |
 |---|----------|--------------|
@@ -92,7 +92,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 
 ### Deel III — Wortproductie
 
-#### Hoofdstuk 6 — Maischen en wortfiltratie
+#### Hoofdstuk 7 — Maischen en wortfiltratie
 
 | # | Notebook | Beschrijving |
 |---|----------|--------------|
@@ -100,7 +100,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [De filterkuip simuleren](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H6_Maischen_Filtratie/02_Filterkuip_simuleren.ipynb) | De wet van Darcy met een bed dat dichtslaat: filtertijd, hakken, rendement en de beste belading. |
 | Hobby | [Rekenhulp voor maischen en spoelen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/03_Deel_III_Wortproductie/H6_Maischen_Filtratie/H_Rekenhulp_maischen_en_spoelen.ipynb) | Vijf rekenbladen met invulvelden: maischwater, een stap met kokend water, rendement, hoeveelheid mout en spoelwater. |
 
-#### Hoofdstuk 7 — Wortkoken, warmebreukafscheiding en koeling
+#### Hoofdstuk 8 — Wortkoken, warmebreukafscheiding en koeling
 
 | # | Notebook | Beschrijving |
 |---|----------|--------------|
@@ -112,7 +112,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 
 ### Deel IV — Procescontrole, schaal en engineering
 
-#### Hoofdstuk 8 — Procescontrole, schaal en engineeringprincipes
+#### Hoofdstuk 9 — Procescontrole, schaal en engineeringprincipes
 
 | # | Notebook | Beschrijving |
 |---|----------|--------------|
@@ -126,7 +126,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 
 ### Deel V — Gisting en maturatie
 
-#### Hoofdstuk 9 — Gisting en maturatie
+#### Hoofdstuk 10 — Gisting en maturatie
 
 | # | Notebook | Beschrijving |
 |---|----------|--------------|
@@ -140,7 +140,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 
 ### Deel VI — Downstream processing en kwaliteit
 
-#### Hoofdstuk 10 — Filtratie en stabilisatie
+#### Hoofdstuk 11 — Filtratie en stabilisatie
 
 | # | Notebook | Beschrijving |
 |---|----------|--------------|
@@ -148,7 +148,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [Een crossflowinstallatie ontwerpen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H10_Filtratie_Stabilisatie/02_Crossflowinstallatie_ontwerpen.ipynb) | Een membraan dat vervuilt: terugspoelen, reinigen, de beste flux en het aantal modules. |
 | Hobby | [Rekenhulp voor helder bier](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H10_Filtratie_Stabilisatie/H_Rekenhulp_helder_bier.ipynb) | Vijf rekenbladen met invulvelden: koude rust, gelatine, lucht in het gistvat, verlies en gist bij het bottelen, en de oorzaak van troebel bier. |
 
-#### Hoofdstuk 11 — Afvullen, verpakken en pasteurisatie
+#### Hoofdstuk 12 — Afvullen, verpakken en pasteurisatie
 
 | # | Notebook | Beschrijving |
 |---|----------|--------------|
@@ -156,7 +156,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [Zuurstof in de fles](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H11_Afvullen_Pasteurisatie/02_Zuurstof_in_de_fles.ipynb) | Een balans over de lucht en de zuurstof: een tweede evacuatie, zuiverder gas of andere doppen? |
 | Hobby | [Rekenhulp voor bottelen en tappen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H11_Afvullen_Pasteurisatie/H_Rekenhulp_bottelen_tappen.ipynb) | Vijf rekenbladen met invulvelden: flessen en suiker, zuurstof in de hals, houdbaarheid, druk en slang van een vaatje, en de oorzaak van een flesprobleem. |
 
-#### Hoofdstuk 12 — Reiniging en desinfectie
+#### Hoofdstuk 13 — Reiniging en desinfectie
 
 | # | Notebook | Beschrijving |
 |---|----------|--------------|
@@ -164,7 +164,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [Van spoelwater naar biogas](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H12_Reiniging_Desinfectie/02_Van_spoelwater_naar_biogas.ipynb) | Een balans over acht deelstromen afvalwater: water besparen, minder bier verliezen, de buffertank en biogas. |
 | Hobby | [Rekenhulp voor schoonmaken en ontsmetten](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H12_Reiniging_Desinfectie/H_Rekenhulp_schoonmaken.ipynb) | Vijf rekenbladen met invulvelden: hoeveel middel, hoe goed spoelen, weekwater mengen, waterverbruik, en de vuile plek zoeken. |
 
-#### Hoofdstuk 13 — Microbiologische controle en kwaliteitszorg
+#### Hoofdstuk 14 — Microbiologische controle en kwaliteitszorg
 
 | # | Notebook | Beschrijving |
 |---|----------|--------------|
@@ -172,7 +172,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [Ruis of signaal? Een regelkaart lezen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H13_Microbiologie_Kwaliteit/02_Ruis_of_signaal_regelkaart.ipynb) | Een regelkaart met drie alarmregels, valse alarmen en procescapabiliteit voor de CO₂ in de fles. |
 | Hobby | [Rekenhulp: houdt mijn bier het vol?](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/06_Deel_VI_Downstream/H13_Microbiologie_Kwaliteit/H_Rekenhulp_houdt_mijn_bier_het_vol.ipynb) | Vier onderdelen met invulvelden: hoe kwetsbaar is je recept, tijd tot troebel bier, druk in de fles, en de schuldige achter een foute smaak. |
 
-#### Hoofdstuk 14 — Historische ontwikkeling van het brouwproces
+#### Hoofdstuk 15 — Historische ontwikkeling van het brouwproces
 
 | # | Notebook | Beschrijving |
 |---|----------|--------------|
@@ -180,7 +180,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | 2 | [IJs of machine? Koude en schaal in 1880](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H14_Historiek/02_IJs_of_machine.ipynb) | Hoeveel ijs of steenkool vraagt een lagerbier, en vanaf welke schaal kan een gistvat niet meer zonder koeling? |
 | Hobby | [Rekenhulp: brouw zoals vroeger](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H14_Historiek/H_Rekenhulp_brouw_zoals_vroeger.ipynb) | Vier onderdelen met invulvelden: kokend en koud water mengen, twee bieren uit één storting, een oud recept omrekenen naar jouw ketel, en ijs om af te koelen. |
 
-#### Hoofdstuk 15 — Belgische bierstijlen en brouwschema's
+#### Hoofdstuk 16 — Belgische bierstijlen en brouwschema's
 
 | # | Notebook | Beschrijving |
 |---|----------|--------------|
@@ -204,6 +204,8 @@ De rode draad is het **systeemdenken** uit Hoofdstuk 1: brouwen als een gekoppel
 ---
 
 ## Mapstructuur
+
+De mapnamen gebruiken nog de oude hoofdstuknummers: de map `H6_…` hoort bij Hoofdstuk 7, `H7_…` bij Hoofdstuk 8, en zo verder tot `H15_…` bij Hoofdstuk 16. De map `H6T_Toevoegingen` hoort bij Hoofdstuk 6. Zo blijven de bestaande links en QR-codes werken.
 
 ```
 BHBT-Python-oefeningen/

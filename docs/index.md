@@ -252,7 +252,7 @@ Zes rekenbladen met invulvelden: pakjes, starter, gist uit de pot, vergistingsgr
 
 ---
 
-### Toevoegingen: graan, suiker, kleurkaramel, kruiden en fruit
+### Hoofdstuk 6 — Toevoegingen: graan, suiker, kleurkaramel, kruiden en fruit
 
 De eerste notebook berekent een storting met maïs of suiker, de tweede ontwerpt een fruitbier.
 
@@ -288,7 +288,7 @@ Vier onderdelen met invulvelden: suiker in je recept, kruiden van proefglas naar
 
 ---
 
-### Hoofdstuk 6 — Maischen en wortfiltratie
+### Hoofdstuk 7 — Maischen en wortfiltratie
 
 De eerste notebook volgt de enzymen in de maische, de tweede het wort door het filterbed.
 
@@ -324,7 +324,7 @@ Vijf rekenbladen met invulvelden: maischwater, een stap met kokend water, rendem
 
 ---
 
-### Hoofdstuk 7 — Wortkoken, warmebreukafscheiding en koeling
+### Hoofdstuk 8 — Wortkoken, warmebreukafscheiding en koeling
 
 De eerste notebook koelt het wort, de tweede geeft het zuurstof.
 
@@ -360,7 +360,7 @@ Vijf rekenbladen met invulvelden: volume en SG voor het koken, bijsturen, opwarm
 
 ---
 
-### Hoofdstuk 8 — Procescontrole, schaal en engineeringprincipes
+### Hoofdstuk 9 — Procescontrole, schaal en engineeringprincipes
 
 De eerste notebook houdt een gisttank op temperatuur, de tweede haalt alcohol uit bier. De derde en de vierde rekenen met modellen van de gisting.
 
@@ -416,7 +416,7 @@ Vijf rekenbladen met invulvelden: thermometer nakijken, recept opschalen, volume
 
 ---
 
-### Hoofdstuk 9 — Gisting en maturatie
+### Hoofdstuk 10 — Gisting en maturatie
 
 De eerste notebook plant de gist zelf, de tweede en de derde volgen het bier in de tank, en de vierde vergelijkt batch met continue systemen.
 
@@ -472,7 +472,7 @@ Vijf rekenbladen met invulvelden: vergistingsgraad, warmte van het gistvat, bott
 
 ---
 
-### Hoofdstuk 10 — Filtratie en stabilisatie
+### Hoofdstuk 11 — Filtratie en stabilisatie
 
 De eerste notebook leest een drukcurve, de tweede ontwerpt een membraaninstallatie.
 
@@ -508,7 +508,7 @@ Vijf rekenbladen met invulvelden: koude rust, gelatine, lucht in het gistvat, ve
 
 ---
 
-### Hoofdstuk 11 — Afvullen, verpakken en pasteurisatie
+### Hoofdstuk 12 — Afvullen, verpakken en pasteurisatie
 
 De eerste notebook volgt een fles door de tunnelpasteur, de tweede volgt de zuurstof in de fles.
 
@@ -544,7 +544,7 @@ Vijf rekenbladen met invulvelden: flessen en suiker, zuurstof in de hals, houdba
 
 ---
 
-### Hoofdstuk 12 — Reiniging en desinfectie
+### Hoofdstuk 13 — Reiniging en desinfectie
 
 De eerste notebook zoekt het goedkoopste reinigingsprogramma, de tweede volgt het vuil tot in de zuivering.
 
@@ -580,7 +580,7 @@ Vijf rekenbladen met invulvelden: hoeveel middel, hoe goed spoelen, weekwater me
 
 ---
 
-### Hoofdstuk 13 — Microbiologische controle en kwaliteitszorg
+### Hoofdstuk 14 — Microbiologische controle en kwaliteitszorg
 
 De eerste notebook rekent uit wat een steekproef bewijst, de tweede leert ruis van signaal onderscheiden op een regelkaart.
 
@@ -616,7 +616,7 @@ Vier onderdelen met invulvelden: hoe kwetsbaar is je recept, tijd tot troebel bi
 
 ---
 
-### Hoofdstuk 14 — Historische ontwikkeling van het brouwproces
+### Hoofdstuk 15 — Historische ontwikkeling van het brouwproces
 
 De eerste notebook rekent na waarom de brouwer bij de batch bleef, de tweede vergelijkt ijs met de koelmachine.
 
@@ -652,7 +652,7 @@ Vier onderdelen met invulvelden: kokend en koud water mengen, twee bieren uit é
 
 ---
 
-### Hoofdstuk 15 — Belgische bierstijlen en brouwschema's
+### Hoofdstuk 16 — Belgische bierstijlen en brouwschema's
 
 De eerste notebook zet de bierstijlen op een kaart, de tweede bouwt een brouwschema voor je eigen brouwzaal.
 
