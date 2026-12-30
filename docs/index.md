@@ -684,7 +684,7 @@ Reken een brouwschema om naar je eigen volume en rendement, en zie wat stamwort,
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
 </a>
 
-Vier onderdelen met invulvelden: een Belgisch recept voor jouw ketel, andere hop gebruiken, alcohol berekenen, en suiker voor de fles.
+Vier onderdelen met invulvelden: een Belgisch recept voor jouw ketel (veertien stijlen en zes varianten), andere hop gebruiken, alcohol berekenen, en suiker voor de fles.
 
 ---
 
