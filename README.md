@@ -186,7 +186,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 |---|----------|--------------|
 | 1 | [Teken je eigen stijlkaart](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H15_Bierstijlen/01_Teken_je_eigen_stijlkaart.ipynb) | Zet veertien Belgische bierstijlen op een kaart, eerst volgens kleur en alcohol, dan met zes eigenschappen tegelijk, en zoek de stijl die het dichtst bij je eigen bier ligt. |
 | 2 | [Van stijl naar brouwfiche](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H15_Bierstijlen/02_Van_stijl_naar_brouwfiche.ipynb) | Reken een brouwschema om naar je eigen volume en rendement, en zie wat stamwort, suiker en maischtemperatuur met het bier doen. |
-| Hobby | [Rekenhulp: jouw recept, jouw ketel](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H15_Bierstijlen/H_Rekenhulp_jouw_recept_jouw_ketel.ipynb) | Vier onderdelen met invulvelden: een Belgisch recept voor jouw ketel, andere hop gebruiken, alcohol berekenen, en suiker voor de fles. |
+| Hobby | [Rekenhulp: jouw recept, jouw ketel](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H15_Bierstijlen/H_Rekenhulp_jouw_recept_jouw_ketel.ipynb) | Vier onderdelen met invulvelden: een Belgisch recept voor jouw ketel (veertien stijlen en zes varianten), andere hop gebruiken, alcohol berekenen, en suiker voor de fles. |
 
 ---
 
