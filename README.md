@@ -193,6 +193,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 | # | Notebook | Beschrijving |
 |---|----------|--------------|
 | 1 | [Hoeveel proevers heb ik nodig?](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H17_Sensoriek/01_Hoeveel_proevers_heb_ik_nodig.ipynb) | Een driehoeksproef ontwerpen: hoeveel juiste antwoorden zijn meer dan toeval, en hoeveel proevers vinden een echt verschil? |
+| 2 | [Tien bieren op één kaart](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H17_Sensoriek/02_Tien_bieren_op_een_kaart.ipynb) | Een eenvoudige hoofdcomponentenanalyse (PCA): zet panelscores van vijf pilsen en vijf light bieren op één kaart, en leg je eigen bier ernaast. Gegevens: Malfliet et al. (2009). |
 | Hobby | [Rekenhulp: ik en mijn proefpanel](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/07_Deel_VII_Historiek_Stijlen/H17_Sensoriek/H_Rekenhulp_ik_en_mijn_proefpanel.ipynb) | Vier onderdelen met invulvelden: is je driehoeksproef echt of toeval, hoeveel alcohol zit er in je proefavond, hoe lang blijft je bier op zijn best, en een smaakspin van twee bieren. |
 
 ---
