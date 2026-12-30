@@ -252,6 +252,42 @@ Zes rekenbladen met invulvelden: pakjes, starter, gist uit de pot, vergistingsgr
 
 ---
 
+### Toevoegingen: graan, suiker, kleurkaramel, kruiden en fruit
+
+De eerste notebook berekent een storting met maïs of suiker, de tweede ontwerpt een fruitbier.
+
+---
+
+### 1. Hoeveel mout mag ik vervangen?
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H6T_Toevoegingen/01_Hoeveel_mout_mag_ik_vervangen.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een storting met maïs of suiker berekenen: massa's, alcohol, restextract en genoeg stikstof voor de gist.
+
+---
+
+### 2. Een kriek zonder verrassingen
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H6T_Toevoegingen/02_Een_kriek_zonder_verrassingen.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Een fruitbier ontwerpen: alcohol na de fruitgift, druk in de fles en verlies van de rode kleur.
+
+---
+
+### Rekenhulp voor de hobbybrouwer: wat doet deze extra met mijn bier?
+
+<a href="https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H6T_Toevoegingen/H_Rekenhulp_wat_doet_deze_extra.ipynb" target="_blank" rel="noopener">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
+</a>
+
+Vier onderdelen met invulvelden: suiker in je recept, kruiden van proefglas naar ketel, fruit in je bier, en druk in de fles.
+
+---
+
 ### Hoofdstuk 6 — Maischen en wortfiltratie
 
 De eerste notebook volgt de enzymen in de maische, de tweede het wort door het filterbed.
