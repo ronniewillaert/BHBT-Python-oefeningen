@@ -78,6 +78,7 @@ Zes notebooks die samen een geïntegreerde waterdesign-workflow vormen — van f
 |---|----------|--------------|
 | 1 | [Groei en suikeropname](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/01_Groei_en_suikeropname.ipynb) | Celgroei, sterolen en de volgorde van de suikers: te weinig gist, te weinig zuurstof of te koud? |
 | 2 | [Alcoholvrij bier ontwerpen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/02_Alcoholvrij_bier.ipynb) | Van suikerprofiel en gistsoort naar alcoholgehalte, met een Monte Carlo-simulatie van de veiligheidsmarge. |
+| 3 | [Een gist kiezen](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/03_Een_gist_kiezen.ipynb) | Keuzehulp met 44 commerciële gisten en 18 andere culturen: bierstijl, temperatuur, suiker, fenolen en combinaties. |
 | Hobby | [Rekenhulp voor gist](https://colab.research.google.com/github/ronniewillaert/BHBT-Python-oefeningen/blob/main/notebooks/02_Deel_II_Grondstoffen/H5_Gist/H_Rekenhulp_gist.ipynb) | Zes rekenbladen met invulvelden: pakjes, starter, gist uit de pot, vergistingsgraad, een andere gist en CO₂ in de kelder. |
 
 #### Hoofdstuk 6 — Toevoegingen: graan, suiker, kleurkaramel, kruiden en fruit
