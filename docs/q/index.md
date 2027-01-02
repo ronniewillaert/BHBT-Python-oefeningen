@@ -32,6 +32,7 @@ De codes `h6` tot `h15` gebruiken nog het oude hoofdstuknummer: `h6-1` hoort nu 
 | h4-hobby | Hoofdstuk 4, hobbyeditie — Rekenhulp voor hop | [/q/h4-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h4-hobby/) |
 | h5-1 | Hoofdstuk 5, Oefening 1 — Groei en suikeropname | [/q/h5-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h5-1/) |
 | h5-2 | Hoofdstuk 5, Oefening 2 — Alcoholvrij bier ontwerpen | [/q/h5-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h5-2/) |
+| h5-3 | Hoofdstuk 5, Oefening 3 — Een gist kiezen | [/q/h5-3/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h5-3/) |
 | h5-hobby | Hoofdstuk 5, hobbyeditie — Rekenhulp voor gist | [/q/h5-hobby/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h5-hobby/) |
 | h6t-1 | Hoofdstuk 6, Oefening 1 — Hoeveel mout mag ik vervangen? | [/q/h6t-1/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h6t-1/) |
 | h6t-2 | Hoofdstuk 6, Oefening 2 — Een kriek zonder verrassingen | [/q/h6t-2/](https://ronniewillaert.github.io/BHBT-Python-oefeningen/q/h6t-2/) |
